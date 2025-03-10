@@ -28,9 +28,11 @@ pip install requests
 
 ### GET-запросimport requests
 
+```python
 response = requests.get('https://api.github.com')
 print(response.status_code)  # Код статуса (200 = OK)
 print(response.json())       # Ответ в формате JSON
+```
 
 ### GET с параметрамиparams = {'page': 2, 'limit': 10}
 response = requests.get('https://httpbin.org/get', params=params)
