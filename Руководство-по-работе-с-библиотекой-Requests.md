@@ -36,6 +36,7 @@ print(response.json())       # Ответ в формате JSON
 ```
 
 ### GET с параметрами
+# Отправка формы
 ```python
 params = {'page': 2, 'limit': 10}
 response = requests.get('https://httpbin.org/get', params=params)
@@ -85,7 +86,8 @@ except requests.exceptions.HTTPError as err:
 
 ---
 
-## Куки# Получение кук
+## Куки
+# Получение кук
 ```python
 response = requests.get('https://httpbin.org/cookies/set/session/12345')
 print(response.cookies)  # <RequestsCookieJar>
