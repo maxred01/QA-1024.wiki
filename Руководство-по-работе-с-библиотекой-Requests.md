@@ -125,20 +125,3 @@ for line in response.iter_lines():
 response = requests.get('https://httpbin.org/gzip', headers=headers)
 
 ---
-
-## Советы
-
-✅ Всегда:
-- Проверяйте status_code или используйте raise_for_status()
-- Указывайте timeout в продакшн-коде
-- Используйте сессии для нескольких запросов
-
-❌ Не делайте:
-- Не обрабатывайте ответ без проверки статуса
-- Не используйте небезопасные прокси
-- Не отправляйте чувствительные данные без HTTPS
-
-Официальная документация: [requests.readthedocs.io](https://requests.readthedocs.io/)
-
-Тестовый сервер для экспериментов: [httpbin.org](https://httpbin.org)
-``
