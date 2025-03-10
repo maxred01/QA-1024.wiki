@@ -20,8 +20,8 @@
 
 ## Установка
 ```bash
-pip install requests ```
-
+pip install requests
+```
 ---
 
 ## Базовые HTTP-запросы
