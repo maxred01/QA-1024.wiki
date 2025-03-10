@@ -25,7 +25,7 @@ pip install requests
 
 ## Базовые HTTP-запросы
 
-### GET-запросimport requests
+### GET-запрос
 
 ```python
 import requests
@@ -36,6 +36,7 @@ print(response.json())       # Ответ в формате JSON
 ```
 
 ### GET с параметрами
+
 # Отправка формы
 ```python
 params = {'page': 2, 'limit': 10}
@@ -87,6 +88,7 @@ except requests.exceptions.HTTPError as err:
 ---
 
 ## Куки
+
 # Получение кук
 ```python
 response = requests.get('https://httpbin.org/cookies/set/session/12345')
