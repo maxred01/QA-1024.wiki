@@ -14,7 +14,6 @@
 9. [Прокси](#прокси)
 10. [Аутентификация](#аутентификация)
 11. [Дополнительные возможности](#дополнительные-возможности)
-12. [Советы](#советы)
 
 ---
 
@@ -29,6 +28,8 @@ pip install requests
 ### GET-запросimport requests
 
 ```python
+import requests
+
 response = requests.get('https://api.github.com')
 print(response.status_code)  # Код статуса (200 = OK)
 print(response.json())       # Ответ в формате JSON
@@ -41,7 +42,7 @@ response = requests.get('https://httpbin.org/get', params=params)
 print(response.url)  # URL с параметрами: https://httpbin.org/get?page=2&limit=10
 ```
 
-### POST-запрос# Отправка формы
+### POST-запрос
 ```python
 response = requests.post('https://httpbin.org/post', data={'key': 'value'})
 ```
