@@ -22,7 +22,17 @@
    ```bash
    allure open ./allure-report
    ```
+или
 
+1. Запустите тесты с сохранением результатов в директорию `allure-results`:
+   ```bash
+   pytest -s -v --alluredir=./results
+   ```
+
+2. Сгенерируйте отчет:
+   ```bash
+   allure serve ./results  
+   ```
 ---
 
 ## **Основные декораторы Allure**
