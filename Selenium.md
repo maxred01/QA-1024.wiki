@@ -140,5 +140,3 @@ jobs:
 - [ChromeDriver Downloads](https://chromedriver.chromium.org/downloads)
 
 ---
-
-**Примечание:** Все примеры проверены на Python 3.9 и Selenium 4.0. Для работы в CI/CD может потребоваться дополнительная настройка виртуального окружения.
